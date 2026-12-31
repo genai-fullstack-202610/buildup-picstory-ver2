@@ -1,11 +1,15 @@
 .hero {
-    overflow-x: clip; /* 걸친 스티커 때문에 가로 스크롤 생기지 않게 */
+    overflow-x: clip;
     padding: 110px 0 140px;
     background-color: #fbfcff;
     background-image:
+        repeating-linear-gradient(45deg, var(--color-line) 0 1px, transparent 1px 60px),
+        repeating-linear-gradient(-45deg, var(--color-line) 0 1px, transparent 1px 60px);
+    /* background-size: 44px 44px; */
+
+    /* background-image:
         linear-gradient(var(--color-line) 1px, transparent 1px),
-        linear-gradient(90deg, var(--color-line) 1px, transparent 1px);
-    background-size: 44px 44px;
+        linear-gradient(90deg, var(--color-line) 1px, transparent 1px); */
 }
 
 .hero__text {
@@ -30,6 +34,7 @@
     color: var(--color-primary-deep);
     font-weight: 800;
 }
+
 .hero__pill::before {
     content: '';
     width: 14px;
@@ -45,6 +50,7 @@
     display: flex;
     align-items: flex-end;
 }
+
 .hero__memo .sticker {
     margin-bottom: -28px;
 }
