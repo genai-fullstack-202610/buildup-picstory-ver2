@@ -9,8 +9,8 @@ export default function LandingHeader() {
       <div className="container landing-header__inner">
         <Logo />
         <nav className="landing-header__menu">
-          {navItem.map((item) => (
-            <a href={item.href}>
+          {navItem.map((item,i) => (
+            <a href={item.href} key={i} >
               {item.label}
             </a>
           ))}
